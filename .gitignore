@@ -13,7 +13,6 @@ node_modules/
 jsconfig.json
 
 # Local Env Files
-.env.local
 .env.*.local
 
 # Log Files
@@ -29,3 +28,7 @@ yarn-error.log*
 *.njsproj
 *.sln
 *.sw*
+branch_structure.json
+temp_auto_push.bat
+temp_interactive_push.bat
+config.bat
